@@ -1,0 +1,13 @@
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+redis
+celery
+django-ratelimit
+imapclient
+mail-parser
+bleach
+python-dotenv
+requests
+django-cors-headers
